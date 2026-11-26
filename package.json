@@ -1,0 +1,14 @@
+{
+  "name": "salespilot-ai",
+  "version": "1.0.0",
+  "description": "SalesPilot AI - Autonomous AI Sales Voice Agent MVP",
+  "scripts": {
+    "dev": "node start-dev.js",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "test": "cd server && npm test"
+  },
+  "keywords": ["ai", "sales-agent", "voice-agent", "crm", "rag"],
+  "author": "",
+  "license": "MIT"
+}
